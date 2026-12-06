@@ -20,7 +20,7 @@
 
 ---
 
-**AlphaFDE (Alpha Frontier Deployment Engineering)** is a Hangzhou-based company specializing in **AI custom development and enterprise AI implementation solutions** for **new media, e-commerce, and cross-border trade**. This repository showcases our enterprise multi-agent orchestration workbenches and industry pipelines (client deployments stay private; no proprietary source code or client data is published here).
+**AlphaFDE (Alpha Frontier Deployment Engineering)** is a Hangzhou-based company specializing in **AI custom development and enterprise AI implementation solutions** for **new media, e-commerce, and cross-border trade**. This repository showcases our enterprise multi-agent orchestration workbenches and industry pipelines, with all client systems deployed privately inside enterprise infrastructure.
 
 ![AlphaFDE Enterprise Multi-Agent Orchestration UI](assets/preview.png)
 
